@@ -1,0 +1,8 @@
+bomb
+.bomb
+bombk.tar
+psol.txt
+input.txt
+*.out
+*.log
+.DS_Store
